@@ -1,0 +1,21 @@
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.swp
+*~
+
+# Variáveis de ambiente sensíveis
+.env
+.env.local
+*.pem
+*.key
+
+# Backup
+*.bak
+*.backup
